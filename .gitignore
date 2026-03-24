@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+env/
+venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Node
+node_modules/
+package-lock.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Data
+*.db
+*.sqlite
+
+# Environment
+.env
+.env.local
+
+# Cache
+.cache/
+.claude/
+.claude-flow/
+.swarm/
+
+# Large files
+*.so
+*.dll
+*.dylib
