@@ -2,38 +2,41 @@
 __pycache__/
 *.py[cod]
 *.so
-.Python
-env/
-venv/
 *.egg-info/
-dist/
-build/
 .pytest_cache/
+.venv/
+venv/
+env/
 
 # Node
 node_modules/
-package-lock.json
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
 
-# IDE
-.vscode/
-.idea/
-*.swp
-
-# Data
+# Databases / local state
 *.db
 *.sqlite
+*.sqlite3
 
-# Environment
-.env
-.env.local
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
 
-# Cache
-.cache/
+# Local memory / runtime state
 .claude/
-.claude-flow/
 .swarm/
 
-# Large files
-*.so
-*.dll
-*.dylib
+# Environment files
+.env
+.env.*
+
+# Build / dist
+build/
+dist/
+
+# Logs
+*.log
